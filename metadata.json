@@ -1,0 +1,8 @@
+{
+  "name": "Remix Remix Linux Network Activity Monitor",
+  "description": "Standard-library Python 3 Linux network monitor with live dashboard, CSV logging, alerting, and SVG report generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,11 @@
+[project]
+name = "linux-netmon"
+version = "1.0.0"
+description = "Standard-library-only Python 3 Linux Network Activity Monitor and HTML/SVG report generator."
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = []
+
+[project.scripts]
+netmon = "netmon:main"
+netmon-report = "netmon_report:main"
